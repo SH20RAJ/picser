@@ -253,7 +253,7 @@ This application is optimized for Cloudflare Pages with Edge Runtime:
 
 1. Connect your GitHub repository to Cloudflare Pages
 2. Set build command: `npm run build`
-3. Set output directory: `.next`
+3. Set output directory: `.vercel/output`
 4. Add environment variables in Cloudflare Pages settings
 5. Deploy automatically on git push
 
